@@ -1,0 +1,40 @@
+// Adapt path to libraries depending on your installation.
+
+// Layout & components.
+@import '/var/www/onboarding/sandbox.house.gov/web/libraries/bootstrap/scss/root';
+@import '/var/www/onboarding/sandbox.house.gov/web/libraries/bootstrap/scss/reboot';
+@import '/var/www/onboarding/sandbox.house.gov/web/libraries/bootstrap/scss/type';
+@import '/var/www/onboarding/sandbox.house.gov/web/libraries/bootstrap/scss/images';
+@import '/var/www/onboarding/sandbox.house.gov/web/libraries/bootstrap/scss/containers';
+@import '/var/www/onboarding/sandbox.house.gov/web/libraries/bootstrap/scss/grid';
+//@import '/var/www/onboarding/sandbox.house.gov/web/libraries/bootstrap/scss/tables';
+@import '/var/www/onboarding/sandbox.house.gov/web/libraries/bootstrap/scss/forms';
+@import '/var/www/onboarding/sandbox.house.gov/web/libraries/bootstrap/scss/buttons';
+@import '/var/www/onboarding/sandbox.house.gov/web/libraries/bootstrap/scss/transitions';
+//@import '../../../../../libraries/bootstrap/scss/dropdown';
+//@import '../../../../../libraries/bootstrap/scss/button-group';
+//@import '../../../../../libraries/bootstrap/scss/nav';
+//@import '../../../../../libraries/bootstrap/scss/navbar';
+//@import '../../../../../libraries/bootstrap/scss/card';
+//@import '../../../../../libraries/bootstrap/scss/accordion';
+//@import '../../../../../libraries/bootstrap/scss/breadcrumb';
+//@import '../../../../../libraries/bootstrap/scss/pagination';
+//@import '../../../../../libraries/bootstrap/scss/badge';
+//@import '../../../../../libraries/bootstrap/scss/alert';
+//@import '../../../../../libraries/bootstrap/scss/progress';
+//@import '../../../../../libraries/bootstrap/scss/list-group';
+//@import '../../../../../libraries/bootstrap/scss/close';
+//@import '../../../../../libraries/bootstrap/scss/toasts';
+//@import '../../../../../libraries/bootstrap/scss/modal';
+//@import '../../../../../libraries/bootstrap/scss/tooltip';
+//@import '../../../../../libraries/bootstrap/scss/popover';
+//@import '../../../../../libraries/bootstrap/scss/carousel';
+//@import '../../../../../libraries/bootstrap/scss/spinners';
+//@import '../../../../../libraries/bootstrap/scss/offcanvas';
+//@import '../../../../../libraries/bootstrap/scss/placeholders';
+
+// Helpers.
+@import '/var/www/onboarding/sandbox.house.gov/web/libraries/bootstrap/scss/helpers';
+
+// Utilities.
+@import '/var/www/onboarding/sandbox.house.gov/web/libraries/bootstrap/scss/utilities/api';

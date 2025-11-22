@@ -1,0 +1,16 @@
+// Adapt path to libraries depending on your installation.
+
+// Default variables.
+@import 'configuration-import';
+@import '/var/www/onboarding/sandbox.house.gov/web/libraries/bootstrap/scss/root';
+
+.ck-content {
+  @import '/var/www/onboarding/sandbox.house.gov/web/libraries/bootstrap/scss/reboot';
+  @import '/var/www/onboarding/sandbox.house.gov/web/libraries/bootstrap/scss/type';
+  @import '/var/www/onboarding/sandbox.house.gov/web/libraries/bootstrap/scss/images';
+  @import '/var/www/onboarding/sandbox.house.gov/web/libraries/bootstrap/scss/containers';
+  @import '/var/www/onboarding/sandbox.house.gov/web/libraries/bootstrap/scss/grid';
+  @import '/var/www/onboarding/sandbox.house.gov/web/libraries/bootstrap/scss/tables';
+  @import '/var/www/onboarding/sandbox.house.gov/web/libraries/bootstrap/scss/helpers';
+  @import '/var/www/onboarding/sandbox.house.gov/web/libraries/bootstrap/scss/utilities/api';
+}

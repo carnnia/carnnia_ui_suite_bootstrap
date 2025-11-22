@@ -1,0 +1,3 @@
+carnnia_ui_suite_bootstrap.settings:
+  type: ui_suite_bootstrap.settings
+  label: 'carnnia_ui_suite_bootstrap settings'

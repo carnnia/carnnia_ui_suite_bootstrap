@@ -1,0 +1,14 @@
+{
+  "name": "carnnia-ui-suite-bootstrap",
+  "version": "1.0.0",
+  "description": "Custom UI Suite Bootstrap theme for Carnnia",
+  "scripts": {
+    "build": "node build-scss.js",
+    "build:production": "node build-scss.js --minified",
+    "watch": "node build-scss.js --watch"
+  },
+  "devDependencies": {
+    "sass": "^1.80.0"
+  },
+  "private": true
+}
